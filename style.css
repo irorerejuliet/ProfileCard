@@ -1,0 +1,90 @@
+
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      background: #f4f4f4;
+      padding: 20px;
+    }
+    article {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      width: 100%;
+      max-width: 600px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .info_details {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      flex-wrap: wrap;
+      justify-content: center;
+      text-align: center;
+    }
+    figure {
+      margin: 0;
+    }
+    img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .User_Bio p {
+      margin: 10px 0;
+    }
+    .time {
+      background-color: aliceblue;
+      padding: 10px;
+      border-radius: 5px;
+    }
+    .Current_time{
+        color: blue;
+    }
+    .social-icons {
+      text-align: center;
+    }
+    .social-icons img {
+      width: 30px;
+      height: 30px;
+      transition: transform 0.3s;
+    }
+    .social-icons img:hover {
+      transform: scale(1.2);
+    }
+    .listItems {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .hobbies_container, .dislike_container {
+      background-color: whitesmoke;
+      padding: 10px;
+      border-radius: 5px;
+    }
+    .hobbies-wrapper, .dislike-wrapper {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .hobbies-icon, .dislike-icon {
+      width: 20px;
+      height: 20px;
+    }
+    @media (min-width: 768px) {
+      .listItems {
+        flex-direction: row;
+        justify-content: space-between;
+      }
+    }
+ 
