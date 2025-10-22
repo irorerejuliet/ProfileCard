@@ -1,63 +1,106 @@
-# Profile Card Project
+Responsive Profile Website
 
-This project is a responsive **Profile Card** built using **HTML** and **CSS**. It showcases a personal profile with an image, bio, current time, social media links, hobbies, and dislikes. The layout is designed to be mobile-first and fully responsive across all screen sizes.
+This project is a three-page responsive website built using HTML, CSS, and a bit of JavaScript.
+It includes a Profile Card, About Me, and Contact page — all designed with accessibility, semantic HTML, and full responsiveness in mind.
 
-##  Features
+ Pages Overview
+1. Profile Card
 
-* **Responsive Design** – Adjusts layout for mobile, tablet, and desktop screens.
-* **Profile Image & Bio** – Displays user information and short biography.
-* **Dynamic Time Display** – Shows the current time in milliseconds using JavaScript.
-* **Social Media Links** – Clickable icons linking to Twitter, LinkedIn, and GitHub.
-* **Hobbies & Dislikes Sections** – Organized lists with icons and styling.
+Displays personal information including:
 
-##  Technologies Used
+Profile image and bio
 
-* **HTML5** – Structure of the profile card.
-* **CSS3** – Styling and responsive layout.
-* **JavaScript** – Updates and displays current time.
+Dynamic current time (updated with JavaScript)
 
-##  Project Structure
+Social media links (Twitter, LinkedIn, GitHub)
 
-```
+Hobbies and dislikes, visually styled with icons
 
+2. About Me
 
- index.html       # Main HTML file
-style.css        # Stylesheet for the project
- images/          # Folder containing all icons and profile image
- README.md        # This README file
-```
+A reflective page describing:
 
-##  How to Run the Project
+Bio: Personal introduction
 
-1. Clone or download the project folder.
-2. Open `index.html` in any web browser.
+Goals in the Program: Learning objectives
 
-##  Social Links
+Areas of Low Confidence: Growth mindset section
 
-You can connect with me on:
+Note to Future Self: Motivational reminder
 
+Extra Thoughts: Open reflection
+
+Each section uses semantic HTML (<main>, <section>, <h2>, <p>) and includes data-testid attributes for testing and accessibility.
+
+3. Contact Page
+
+A simple, accessible Contact Form with:
+
+Input validation (Full name, Email, Subject, Message)
+
+Error messages and success confirmation
+
+Linked labels for accessibility
+
+Fully keyboard-navigable design
+
+ Features
+
+Fully Responsive Layout — Scales perfectly on mobile, tablet, and desktop
+
+Semantic & Accessible HTML — WCAG-compliant structure
+
+Keyboard Navigable — Every element can be accessed with Tab keys
+
+Dynamic Time Display — Profile page updates in real-time
+
+Unified Design System — Consistent colors, typography, and card structure
+
+ Technologies Used
+
+HTML5 — Semantic structure for all pages
+
+CSS3 — Custom styling and responsive design
+
+JavaScript — Handles time display and form validation
+
+ Project Structure
+project-folder/
+
+ index.html         # Profile Card Page
+about.html         # About Me Page
+contact.html       # Contact Form Page
+ style.css          # Stylesheet for all pages
+images/            # Icons and profile image
+README.md          # This file
+
+ How to Run the Project
+
+Clone or download the repository
+
+Open index.html in your browser to start
+
+Use the navigation links (inside the card) to explore About and Contact pages
+
+ Social Links
+
+Connect with me:
 [![Twitter](images/twitter.png)](https://twitter.com/irorerejuliet1)
 [![LinkedIn](images/Linkdin.png)](https://www.linkedin.com/in/irorere-juliet-092b92320)
 [![GitHub](images/Github.png)](https://github.com/irorerejuliet)
 
-##  Demo / Preview
 
 
 
-##  Badges
 
-
-```
+ Badges
 ![HTML](https://img.shields.io/badge/HTML-5-orange)
 ![CSS](https://img.shields.io/badge/CSS-3-blue)
-![Responsive-Design](https://img.shields.io/badge/Responsive-Yes-brightgreen)
-```
+![JavaScript](https://img.shields.io/badge/JS-Enabled-yellow)
+![Accessibility](https://img.shields.io/badge/Accessible-Yes-brightgreen)
+![Responsive](https://img.shields.io/badge/Responsive-All%20Screens-success)
 
-##  Author
+ Author
 
-**Juliet Irorere**
-A passionate Front-End Developer focused on creating responsive and user-friendly web interfaces.
-
-
-
-
+Juliet Irorere
+A passionate Front-End Developer focused on creating responsive, accessible, and user-centered web experiences.

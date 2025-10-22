@@ -3,11 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Responsive Profile Card</title>
-   <link rel="stylesheet" href="style.css">
+  <title>Profile | Juliet</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <article data-testid="test-profile-card">
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html" class="active">Profile</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
     <div class="info_details">
       <figure>
         <img src="images/potriat.jpg" alt="User Avatar" data-testid="test-user-avatar">
@@ -17,24 +25,30 @@
         <p>Web Developer (FrontEnd)</p>
       </div>
     </div>
+
     <div class="info">
       <div class="User_Bio">
-        <p data-testid="test-user-bio">A passionate developer, demonstrates a strong ability to create responsive and visually appealing web applications. Committed to continuous learning and staying updated with the latest industry trends.</p>
-        <p class="time">Current Time (ms): <span class="Current_time" data-testid="test-user-time" id="time"></span></p>
+        <p data-testid="test-user-bio">
+          A passionate developer with a strong ability to create responsive and visually appealing web applications.
+          Committed to continuous learning and staying updated with the latest industry trends.
+        </p>
+        <p class="time">Current Time (ms): <span class="Current_time" id="time"></span></p>
       </div>
+
       <nav class="social-icons">
         <p>Connect With Me</p>
         <a href="https://twitter.com/irorerejuliet1" target="_blank"><img src="images/twitter.png" alt="Twitter"></a>
         <a href="https://www.linkedin.com/in/irorere-juliet-092b92320" target="_blank"><img src="images/Linkdin.png" alt="LinkedIn"></a>
         <a href="https://github.com/irorerejuliet" target="_blank"><img src="images/Github.png" alt="GitHub"></a>
       </nav>
+
       <section class="listItems">
         <div class="hobbies_container">
           <div class="hobbies-wrapper">
             <img src="images/Like.png" class="hobbies-icon" alt="hobbiesIcon">
             <h3>Hobbies</h3>
           </div>
-          <ul data-testid="test-user-hobbies">
+          <ul>
             <li>Coding</li>
             <li>Reading</li>
             <li>Researching</li>
@@ -43,14 +57,15 @@
             <li>Visiting New Restaurants</li>
           </ul>
         </div>
+
         <div class="dislike_container">
           <div class="dislike-wrapper">
             <img src="images/dislike.png" class="dislike-icon" alt="dislikeIcon">
             <h3>Dislikes</h3>
           </div>
-          <ul data-testid="test-user-dislikes">
+          <ul>
             <li>Procrastination</li>
-            <li>Slow internet</li>
+            <li>Slow Internet</li>
             <li>Loud Chewing</li>
             <li>Noisy Environment</li>
             <li>Bugs and Errors</li>
@@ -60,6 +75,7 @@
       </section>
     </div>
   </article>
+
   <script>
     document.getElementById('time').textContent = Date.now();
   </script>

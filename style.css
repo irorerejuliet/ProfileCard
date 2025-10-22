@@ -2,7 +2,7 @@
     * {
       box-sizing: border-box;
     }
-    body {
+    /* body {
       font-family: Arial, sans-serif;
       display: flex;
       justify-content: center;
@@ -11,7 +11,17 @@
       margin: 0;
       background: #f4f4f4;
       padding: 20px;
-    }
+    } */
+     body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f4f4;
+  padding: 20px;
+  display: flex;
+  flex-direction: column; /* Stack navbar on top, content below */
+  align-items: center; /* Center content horizontally */
+}
+
     article {
       background: #fff;
       padding: 20px;
@@ -84,10 +94,133 @@
       width: 20px;
       height: 20px;
     }
-    @media (min-width: 768px) {
-      .listItems {
-        flex-direction: row;
-        justify-content: space-between;
-      }
-    }
+
+
+
+      /* === Navbar Styling === */
+.navbar {
+  width: 100%;
+  background-color: darkblue;
+  padding: 15px 0;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 0;
+  margin: 0;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s, border-bottom 0.3s;
+}
+
+.navbar a:hover {
+  color: lightblue;
+  border-bottom: 2px solid white;
+}
+
+@media (max-width: 600px) {
+  .navbar ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}
+
+
+      /* Contact & About page extras */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background-color: darkblue;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: navy;
+}
+
+.error {
+  color: red;
+  font-size: 0.9em;
+}
+
+.success {
+  color: green;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+section {
+  margin-top: 20px;
+}
+
+ /* 🌍 RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  article {
+    padding: 15px;
+  }
+
+  .navbar ul {
+    gap: 15px;
+  }
+
+  .info_details img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .listItems {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 10px;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  h1, h2 {
+    font-size: 1.2rem;
+  }
+
+  p, li {
+    font-size: 0.95rem;
+  }
+}
+
+    
  
